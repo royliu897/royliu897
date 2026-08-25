@@ -2,8 +2,8 @@
 
 Computer Science student at UT Austin interested in machine learning, simulation, and scientific computing.
 
-- arXiv preprint: [Physics-Informed Modulated SIREN for Hamiltonian Reconstruction](https://arxiv.org/abs/2608.10350)
-- Website: [royliu897.github.io](https://github.com/royliu897/royliu897.github.io)
+- arXiv preprint: [Observation geometry for uncertainty-aware Hamiltonian inference and experimental design in quantum magnets](https://arxiv.org/abs/2608.10350)
+- Website: [royrliu.com](https://royrliu.com)
 - Contact: `royrliu@utexas.edu`
 
 Selected public projects:
