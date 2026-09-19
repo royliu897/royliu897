@@ -8,6 +8,6 @@ Computer Science student at UT Austin interested in machine learning, simulation
 
 Selected public projects:
 
-- [limited-slip-differential-model](https://github.com/royliu897/stock-movement-predictor)
+- [limited-slip-differential-model](https://github.com/royliu897/limited-slip-differential-model)
 - [stock-movement-predictor](https://github.com/royliu897/stock-movement-predictor)
 - [grape-pulse-optimizer](https://github.com/royliu897/grape-pulse-optimizer)
